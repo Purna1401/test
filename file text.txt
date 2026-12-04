@@ -1,1 +1,3 @@
 file text 
+
+today is friday 
