@@ -3,4 +3,4 @@ this is text file
 Typed mistake
 today is friday
 today is Monday and evening now
-tomorow is tuesday
+tomorow is wednesday
